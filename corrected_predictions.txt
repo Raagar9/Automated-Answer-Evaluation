@@ -1,0 +1,1 @@
+bootstrapping is a method used to assess the reliability of a statistic log generative multiple simulated sample from a single dataset through sampling with replacement

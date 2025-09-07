@@ -1,0 +1,71 @@
+PS C:\CollegeStuff\TY\SI\CP\Automated Answer Sheet Checking v1> python .\lineSegmentation.py
+Detected line boundaries: [21, 117, 216, 312, 424, 441]
+Line images saved to 'segmented_lines'
+Removed black image: line_5.png
+
+PS C:\CollegeStuff\TY\SI\CP\Automated Answer Sheet Checking v1> python .\wordSegmentation.py
+['line_1.png', 'line_2.png', 'line_3.png', 'line_4.png']
+Detected word boundaries for line_1.png: [11, 319, 417, 510, 691, 809, 894, 1050, 1206, 1280]
+Word images saved to 'segmented_words_uncropped' and 'segmented_words_cropped'
+Detected word boundaries for line_2.png: [9, 263, 354, 426, 665, 765, 1038, 1249, 1280]
+Word images saved to 'segmented_words_uncropped' and 'segmented_words_cropped'
+Detected word boundaries for line_3.png: [7, 232, 430, 592, 679, 865, 1072, 1266, 1280]
+Word images saved to 'segmented_words_uncropped' and 'segmented_words_cropped'
+Detected word boundaries for line_4.png: [199, 431, 567, 1075, 1280]
+Word images saved to 'segmented_words_uncropped' and 'segmented_words_cropped'
+Removed white image: line_1_word_9.png
+Removed white image: line_2_word_8.png
+Removed white image: line_3_word_8.png
+Removed white image: line_4_word_4.png
+Removed white image: line_1_word_9_cropped.png
+Removed white image: line_2_word_8_cropped.png
+Removed white image: line_3_word_8_cropped.png
+Removed white image: line_4_word_4_cropped.png
+
+PS C:\CollegeStuff\TY\SI\CP\Automated Answer Sheet Checking v1> python .\temp.py
+2024-10-22 22:25:16.446853: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2024-10-22 22:25:17.792039: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Active code page: 65001
+2024-10-22 22:25:20.535211: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:absl:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+(25, 128, 32, 1)
+1/1 ━━━━━━━━━━━━━━━━━━━━ 1s 583ms/step
+Prediction: beststrapping
+Prediction: is
+Prediction: a
+Prediction: method
+Prediction: used
+Prediction: to
+Prediction: asbess
+Prediction: the
+Prediction: reliasility
+Prediction: of
+Prediction: a
+Prediction: atatistic
+Prediction: loy
+Prediction: generating
+Prediction: multiple
+Prediction: simulated
+Prediction: samples
+Prediction: frrom
+Prediction: a
+Prediction: single
+Prediction: dataset
+Prediction: thhrugh
+Prediction: samping
+Prediction: wsith
+Prediction: replacermenti
+2024-10-22 22:25:21.813186: I tensorflow/core/framework/local_rendezvous.cc:404] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+All Predictions:
+beststrapping is a method used to asbess the reliasility of a atatistic loy generating multiple simulated samples frrom a single dataset thhrugh samping wsith replacermenti
+
+PS C:\CollegeStuff\TY\SI\CP\Automated Answer Sheet Checking v1> python noisyChannel.py
+Corrected predictions saved to 'corrected_predictions.txt'.
+
+PS C:\CollegeStuff\TY\SI\CP\Automated Answer Sheet Checking v1> python eval.py
+Prediction: bootstrapping is a method used to assess the reliability of a statistic log generative multiple simulated sample from a single dataset through sampling with replacement
+TF-IDF Similarity Score: 0.3311
+Word2Vec CBOW Similarity Score: 0.5430
+Word2Vec Skip-Gram Similarity Score: 0.9822
+--------------------------------------------------

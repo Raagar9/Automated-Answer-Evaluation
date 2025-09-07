@@ -1,0 +1,1 @@
+beststrapping is a method used to asbess the reliasility of a atatistic loy generating multiple simulated samples frrom a single dataset thhrugh samping wsith replacermenti
