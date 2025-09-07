@@ -1,0 +1,1 @@
+Bootstrapping is a resampling technique that estimates the sampling distribution of a statistic by repeatedly drawing samples from the original dataset with replacement.

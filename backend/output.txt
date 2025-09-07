@@ -1,0 +1,37 @@
+2024-10-23 16:39:30.178707: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2024-10-23 16:39:33.113169: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2024-10-23 16:39:39.906723: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:absl:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+Batch shape: (25, 128, 32, 1)
+
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 2s/step
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m2s[0m 2s/step
+2024-10-23 16:39:43.411843: I tensorflow/core/framework/local_rendezvous.cc:404] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+Prediction: beststrapping
+Prediction: is
+Prediction: a
+Prediction: method
+Prediction: used
+Prediction: to
+Prediction: asbess
+Prediction: the
+Prediction: reliasility
+Prediction: of
+Prediction: a
+Prediction: atatistic
+Prediction: loy
+Prediction: generating
+Prediction: multiple
+Prediction: simulated
+Prediction: samples
+Prediction: frrom
+Prediction: a
+Prediction: single
+Prediction: dataset
+Prediction: thhrugh
+Prediction: samping
+Prediction: wsith
+Prediction: replacermenti
+All Predictions:
+beststrapping is a method used to asbess the reliasility of a atatistic loy generating multiple simulated samples frrom a single dataset thhrugh samping wsith replacermenti
